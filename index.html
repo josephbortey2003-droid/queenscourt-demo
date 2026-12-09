@@ -46,7 +46,7 @@ img{max-width:100%;display:block}a{color:inherit}
 .stars b{font:700 28px 'Cinzel Decorative';color:var(--gold)}
 /* fanned prints that shuffle */
 .fan{position:relative;height:min(600px,70vh);z-index:2}
-.pr{position:absolute;left:50%;top:50%;width:min(330px,26vw);aspect-ratio:3/4;background:#fff;padding:10px 10px 38px;box-shadow:0 30px 60px -20px rgba(0,0,0,.7);transition:transform 1s cubic-bezier(.2,.8,.2,1),z-index 0s .5s}
+.pr{margin:0;position:absolute;left:50%;top:50%;width:min(330px,26vw);aspect-ratio:3/4;background:#fff;padding:10px 10px 38px;box-shadow:0 30px 60px -20px rgba(0,0,0,.7);transition:transform 1s cubic-bezier(.2,.8,.2,1),z-index 0s .5s}
 .pr img{width:100%;height:100%;object-fit:cover}
 .pr span{position:absolute;left:0;right:0;bottom:9px;text-align:center;font:600 12px 'Fustat';letter-spacing:.16em;text-transform:uppercase;color:var(--p3)}
 .pr::before,.pr::after{content:"";position:absolute;width:26px;height:26px;border:2px solid var(--gold2);z-index:2}
@@ -121,8 +121,8 @@ img{max-width:100%;display:block}a{color:inherit}
  .pr{position:relative;left:auto;top:auto;width:100%;padding:0;transform:none!important;box-shadow:none;aspect-ratio:auto;height:78svh;display:none}
  .pr.top{display:block}
  .pr span,.pr::before,.pr::after{display:none}
- .fan::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(46,16,72,.55),transparent 30%,transparent 55%,#2e1048 100%)}
- .hero .copy{margin-top:-150px;padding:0 20px 50px}
+ .fan::after{content:"";position:absolute;inset:0;z-index:6;background:linear-gradient(180deg,rgba(46,16,72,.55),transparent 30%,transparent 55%,#2e1048 100%)}
+ .hero .copy{margin-top:-170px;padding:0 20px 50px;z-index:7}
  .hero h1{font-size:36px}.hero p{font-size:17px}
  .panel,.find{grid-template-columns:1fr}.panel .ph{min-height:0;aspect-ratio:4/5}
  .date{grid-template-columns:1fr}.date .side{display:none}.card{margin:0}
